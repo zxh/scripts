@@ -1,3 +1,5 @@
+#!/bin/bash
+# assh — 用 ~/zxh.pem 以 ec2-user 身份 ssh 到一台 EC2。用法：assh <主机名或IP>
 ec2=$1
 echo "login ${ec2}"
 ssh -i ~/zxh.pem ec2-user@$ec2

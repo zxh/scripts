@@ -1,2 +1,4 @@
+#!/bin/bash
+# sync-golib — 把私有库 github.com/zxh/golib 更新到 master 最新（跳过 sumdb 校验）。用法：sync-golib
 export GONOSUMDB=github.com/zxh/golib
 go get -v github.com/zxh/golib@master

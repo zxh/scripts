@@ -1,2 +1,4 @@
+#!/bin/bash
+# hist — 在 shell 历史里搜关键字。用法：hist <关键字>
 target=$1
 history | grep $target
